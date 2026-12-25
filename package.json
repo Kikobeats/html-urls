@@ -30,7 +30,7 @@
     "urls"
   ],
   "dependencies": {
-    "@metascraper/helpers": "6",
+    "@metascraper/helpers": "7",
     "cheerio": "~1.2.0",
     "is-uri": "~1.2.14",
     "is-url-http": "~2.3.13",
@@ -53,7 +53,7 @@
     "standard-version": "latest"
   },
   "engines": {
-    "node": ">= 22"
+    "node": ">= 22.13"
   },
   "files": [
     "src"
